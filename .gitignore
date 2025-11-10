@@ -1,0 +1,14 @@
+# Cursor IDE files
+ide_state.json
+argv.json
+extensions/
+
+# System files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editor directories
+.vscode/
+.idea/
+
